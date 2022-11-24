@@ -1,0 +1,1 @@
+Leonardo da Vinci said: “Art is never finished, only abandoned.” Software is much like that. The order of code is art. As long as the code does what it is supposed to, how it is ordered does not serve any function but to be appealing and easily digestible to the observer.
